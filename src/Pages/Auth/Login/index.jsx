@@ -2,7 +2,7 @@ import React from "react";
 import { useNavigate } from "react-router-dom";
 import useFormFields from "../../../Hooks/useFormFields";
 import { getAuth } from "../../../Context/AuthContext";
-import Notify from "../../../Utils/Notify";
+import Notify from "../../../Utils/notify";
 
 export default function Login({ handlePage }) {
   const [fields, handleChange, setFields] = useFormFields({

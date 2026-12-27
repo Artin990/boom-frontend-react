@@ -1,6 +1,6 @@
 import React from "react";
 import useFormFields from "../../../Hooks/useFormFields";
-import Notify from "../../../Utils/Notify";
+import Notify from "../../../Utils/notify";
 
 export default function Signup({ handlePage }) {
   const [fields, handleChange, setFields] = useFormFields({
