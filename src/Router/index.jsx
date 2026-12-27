@@ -47,7 +47,7 @@ const router = createBrowserRouter([
     element: <NotFound />,
   },
 ],
-  { basename: "/boom" }
+  { basename: import.meta.env.BASE_URL }
 );
 
 export default router;
